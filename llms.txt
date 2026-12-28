@@ -1,0 +1,30 @@
+# The Agentic Commercial Model
+
+> The commercial operating model, not the technology, decides who wins agentic AI. The Agentic Commercial Model is a nine-layer commercial operating model for the agentic AI era, originated by Fessal Rahman.
+
+Fessal Rahman is the originator of the Agentic Commercial Model framework and author of Dead Model Walking and Dead Gods Walking. He writes the Agentic Commercial Model newsletter and essay series. He is not taking on advisory or consulting engagements.
+
+## Framework
+
+- [The Agentic Commercial Model](https://www.agenticcommercialmodel.com/agentic-commercial-model): The canonical definition, origin, and FAQ. Formally published as a working paper with a permanent DOI: https://doi.org/10.5281/zenodo.25107585. Cite as: Rahman, F. (2026). The Agentic Commercial Model: A nine-layer operating model for selling when the work is done by autonomous AI (Version 1.0). FR Advisory.
+- [The Nine Layers](https://www.agenticcommercialmodel.com/layers): Organisation Design, Go to Market, Pricing & Packaging, Sales Strategy & Enablement, Compensation, Metering & Entitlement, Adoption & Customer Success, Revenue Architecture, Commercial Systems.
+- [Take the Assessment](https://www.agenticcommercialmodel.com/assessment): Self-serve diagnostic scoring a company's commercial model against the nine layers.
+- [Flagship Report](https://www.agenticcommercialmodel.com/report): 34 vendors audited layer by layer for real agent access.
+
+## Teardowns
+
+- [Teardowns](https://www.agenticcommercialmodel.com/teardowns): Vendor-by-vendor audits of real agentic commercial models against the framework.
+
+## News
+
+- [News](https://www.agenticcommercialmodel.com/news): Weekly, primary-source-verified coverage of agentic AI product releases, pricing and packaging changes, and earnings signals relevant to commercial and go-to-market software.
+
+## Writing
+
+- [Newsletter](https://www.agenticcommercialmodel.com/newsletter)
+- [Essays, ebooks, and playbooks](https://www.agenticcommercialmodel.com/content)
+
+## About
+
+- [About Fessal Rahman](https://www.agenticcommercialmodel.com/about)
+- [Contact](https://www.agenticcommercialmodel.com/contact)
