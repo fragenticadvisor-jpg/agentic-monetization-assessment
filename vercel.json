@@ -1,6 +1,19 @@
 {
   "redirects": [
-    { "source": "/portfolio", "destination": "/layers", "permanent": true },
-    { "source": "/portfolio/:path*", "destination": "/layers", "permanent": true }
+    {
+      "source": "/portfolio",
+      "destination": "/layers",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/:path*",
+      "destination": "/layers",
+      "permanent": true
+    },
+    {
+      "source": "/newsletter/season-1/your-ai-is-ready-your-commercial-model-isnt",
+      "destination": "/newsletter/season-1/your-ai-is-ready-your-business-model-isnt",
+      "permanent": true
+    }
   ]
 }
